@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BichriAgro - Agriculture Bio Numérique</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f5f5;
+        }
+
+        .logo {
+            text-align: left;
+        }
+
+        header {
+            background-color: #2e7d32;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+/* Menu inactif */
+nav a:not(.active) {
+    background-color: #388e3c; /* vert clair */
+}
+
+/* Menu actif */
+nav a.active {
+    background-color: #1b5e20; /* vert foncé */
+    color: #fff;
+}
+
+       
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 40px;
+}
+
+     
+
+        h2 {
+            color: #2e7d32;
+        }
+        
+  form {
+    margin: 10px auto;   /* marge extérieure réduite */
+    padding: 5px;        /* espace intérieur réduit */
+    max-width: 400px;    /* largeur max du formulaire */
+  }
+
+  input, textarea, button {
+    width: 100%;         /* occupe toute la largeur */
+    margin: 5px 0;       /* réduit l’espace entre les éléments */
+    padding: 8px;        /* espace interne */
+    box-sizing: border-box;
+  }
+
+ footer {
+            background-color: #1b5e20;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        #order{
+            margin-left: 20px;
+            margin-right: 20px;
+        }
+    </style>
+   
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">
+            <img src="images/agro.png" alt="" width="5%" height="3%">
+        </div>
+
+        <nav>
+            <a href="index.html" class="active">A propos</a>
+            <a href="service.html">Produits</a>
+            <a href="actualité.html">Commander</a>
+            <a href="contact.html">Contact</a>
+            <a href="galerie.html">Galerie</a>
+
+        </nav>
+    </header>
+
+    <section class="products">
+        <div class="product">
+            <h2> Bienvenue chez </h2>
+
+            <img src="images/agro.png" alt="Logo BichriAgro" width="200px" height="200px">
+        </div>
+
+        <div class="product">
+            <h2>A propos</h2>
+            <p>
+            <h1>🌿 BichriAgro 🌿</h1>
+            est une entreprise sénégalaise spécialisée dans l’agriculture biologique. <br>Nous utilisons les
+            outils numériques pour améliorer la productivité, la traçabilité et la distribution des produits bio locaux.
+            </p>
+        </div>
+    </section>
+<br><br><br><br>
+
+        <section id="order" class="section">
+            <h2 style="text-align: center;">Commander un panier</h2>
+
+           
+            <form>
+                <input type="email" placeholder="Adresse e-mail" required>
+                <textarea placeholder="Votre commande (ex : 1kg oignons, 2kg tomates)"></textarea>
+                <input type="submit" value="Envoyer la commande">
+            </form>
+        </section>
+
+
+
+        <footer>
+            <h3>Nous contacter</h3>
+            <a href=" mailto:fatimakane796@gmail.com" target="_blank" style="color: white;">BichriAgro@gmail.com</a>
+            <h3>Contact</h3>
+            <p>Email : contact@bichriagro.com</p>
+            <p>Téléphone : +221 7x xxx xx x5</p>
+            <p>Facebook | WhatsApp</p>
+            <p>&copy; 2025 BichriAgro - Tous droits réservés.</p>
+
+
+        </footer>
+
+</body>
+
+</html>
